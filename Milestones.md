@@ -16,7 +16,7 @@
 ## Goal
 * Sort file structure
 ## Due Date
-* September 29, 2023 (meshed with Milestone 2)
+* September 29, 2023 (meshed with Milestone 1)
 
 # Milestone 3: Setup
 ## Goal
@@ -27,6 +27,8 @@
 * JUnit Testing
 * Low level architecture
 * Firmware revamp/written
+## Due Date
+* October 27, 2023
 
 # Milestone 4: Functionality
 ## Goal
@@ -37,6 +39,8 @@
 * JUnit Testing
 * Low level architecture
 * Plugin architecture
+## Due Date
+* February 26, 2024 (meshed with Milestone 5)
 
 # Milestone 5: Multi-Radio Plugin
 ## Goal: Get the plugins to work
@@ -48,6 +52,8 @@
 * JUnit testing
 * Low level architecture
 * Physical design
+## Due Date
+* February 26, 2024 (meshed with Milestone 4)
 
 # Milestone 6: Final Revisions
 ## Goal
@@ -55,3 +61,5 @@
 ## Plot/Agenda/Lore
 * Polishing project
 * JUnit Testing
+## Due Date
+* Week 4, 3rd Term (Date TBD)
