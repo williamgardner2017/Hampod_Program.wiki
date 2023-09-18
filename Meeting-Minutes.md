@@ -93,27 +93,93 @@ Location: F105 A
 * this memo will be due 8:00 AM on Tuesday.
 * naming of the files, Give the date, <Year, month, day> then can put extra stuff like "MDS week x"
 * weekly slides 
-  * each person one page and a visual. not like a hampod but of something you did this week, mock up, UML diagram. 
-  * dont spend too much time doing this. just something quick.
-* weekly reporting should only take about 15 minutes. 
-* planing on having just one radio being able to work but in a frame work way
-* adaptability of ease of adding hardware and support.
-* Indiana school for the blind and the impared.
-  * they may not know anything about amichure radio
-  * may want to introduce them to it and get their feed back. 
+  * Each person one page and a visual. not like a hampod but of something you did this week, mockup, UML diagram. 
+  * Don't spend too much time doing this. just something quick.
+* Weekly reporting should only take about 15 minutes. 
+* Planning on having just one radio being able to work but in a framework way
+* Adaptability of ease of adding hardware and support.
+* Indiana school for the blind and the impaired.
+  * They may not know anything about amateur radio
+  * May want to introduce them to it and get their feedback. 
   * Simoni could establish those connections 
-  * may be helpful to talk with someone who uses a HamPod regularly. 
-* problem again about the speech synthesizer. 
-  * speech synthesis hardware does not make since to Simoni.
-  * there should be open source test to speech software
+  * May be helpful to talk with someone who uses a HamPod regularly. 
+* Problem again about the speech synthesizer. 
+  * Speech synthesis hardware does not make since to Simoni.
+  * There should be open-source test to speech software
 
-* what is evans role in this going ot be
-  * it will make it be easier to change. 
-* how to produce documentation for the visually blind / impaired.
-  * pictures do not really help them, so we need to think about how to adapt the documentation, like for an API.
-  * robs stuff was all either just text files or just bare bones HTML website 
-  * universal design for learning, lets you make materials for blind people. 
+* What is Evan's role in this going to be
+  * It will make it be easier to change. 
+* How to produce documentation for the visually blind / impaired.
+  * Pictures do not really help them, so we need to think about how to adapt the documentation, like for an API.
+  * Rob's stuff was all either just text files or just bare bones HTML website 
+  * Universal design for learning, lets you make materials for blind people. 
   * a lot of the documentation may be very dull to look at since the users can not see 
-  * users may have someone who is not visually impared helping them.
-  * we need to have a contact with the school to get validation on our choices. 
-  * could show it as a proposal. 
+  * Users may have someone who is not visually impared helping them.
+  * We need to have a contact with the school to get validation on our choices. 
+  * Could show it as a proposal. 
+
+## Meeting Three
+Date September 17th, 4:00 PM
+
+Attending: William Gardner, Perez Brendan, Evan Slater
+
+Location: Lakeside 2
+* Third party handler
+  * Switch the order for the plugins mostly
+  * All of the translation can be done in Python
+  * Rest of the communication would all be C calls
+    * Examples: Telling the firmware to transmit something would be C call interacting with C call
+  * Firmware is all specific to the neo
+* Does the firmware handle communication with the radio?
+  * Firmware does handle communication with the radio
+  * Works with Hamlib
+* Swap out Hamlib for something else
+  * Could have a plugin system to allow for different communication libraries
+* Plugin file
+  * Lint the filename itself
+  * Include in file what radio it's meant for
+  * For radio that's handled outside of Hamlib and still have it work maybe without all the modes
+  * Have config for the plugin
+    * When you load up the plugin uses this to set up the plugin 
+      * Config use this file to aid in making it
+  *  Have Hamlib put in what it wants to have the translator translated into bytes and send it through the firmware
+* C vs Python
+  * C is terrible passing through text while python is really good at
+  * Python is not good at bit manipulation, but C is fantastic
+  * Have C do all the lower-level communication or hamlib or firmware calls
+  * Have Python so that you can do data manipulation very easily
+  * Adds new mode then let me move within a bit get really into this this area just control and then works just like easy
+* Numberpad planning
+  * Imagining the number pad as a variable in a threaded program
+  * Control over the number pad can be assigned to different sections of code
+  * In normal mode, the Hampod controls the number pad for extra features
+  * Route button inputs to plugins for additional functionality
+* One goal is to make it easier for users to recognize missing functionality
+* Plugins that build upon the existing ones
+* Configuring Plugins
+  * Use RC (Run Commands) files for configuring Hamlib plugins
+  * Creating a list of potential Hamlib plugins or configuring them as needed.
+  * Offering users choice to configure all plugins during startup if there are many
+  * Keeping a log of user-configured plugins for future sessions
+  * Users won't have many plugins unless they are included by default
+* Important of tracking plugin names, radio names, and associated files
+* Text-to-speech takes up memory and might be memory-intensive
+  * Festival
+* Plugin overhead and Memory Usage
+  * Overhead of plugins is expected to be introduced when they are actually run
+  * Struct defining the plugin itself is not likely to be memory-intensive
+  * Memory usage depends on the size of each plugin; small plugins = negligible, but large ones = concern
+  * Idle plugin not doing anything
+    * Unlikely to cause memory issues
+  * Make a list of all possible radios and let the user specify which one they are using
+  * Plugins are loaded into memory only when called
+  * Role of the controller is a middleman in communication
+  * Uncertainty about how Linux handles running out of memory
+* NanoPi Replacement? 
+  * Possibility of upgrading the hardware for more memory
+  * Current cost estimate for the project is around $60-70
+  * Nano Pi is $20, and a $60 model exists
+  * Keep the project under $300
+  * Most of the parts are inexpensive
+* Firmware
+  * Firmware needs to be tailored to specific hardware
