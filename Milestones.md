@@ -18,7 +18,7 @@
 ## Due Date
 * September 29, 2023 (meshed with Milestone 1)
 
-# Milestone 3: Setup
+# Milestone 3: Demonstrate a minimum feature set
 ## Goal
 * Getting software and hardware setup
 ## Plot/Agenda/Lore
