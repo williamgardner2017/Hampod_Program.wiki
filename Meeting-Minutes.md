@@ -143,6 +143,9 @@ Location: Lakeside 2
     * When you load up the plugin uses this to set up the plugin 
       * Config use this file to aid in making it
   *  Have Hamlib put in what it wants to have the translator translated into bytes and send it through the firmware
+  * Python would be the config file as well, which will list what c files are used for that plugin
+  * C files would also be used for handlinging adding of new modes to a radio
+  * This could be set up to also be able to add new modes to hamlib supported radios
 * C vs Python
   * C is terrible passing through text while python is really good at
   * Python is not good at bit manipulation, but C is fantastic
@@ -183,3 +186,9 @@ Location: Lakeside 2
   * Most of the parts are inexpensive
 * Firmware
   * Firmware needs to be tailored to specific hardware
+* amendments
+* Plugins
+  * python file will be used for both the translation and the config with one per plugin
+    * This would include saying what other C files are included with this plugin
+  * C files are used to add hamlib commands like new modes to the plugin and can have multiple per plugin
+    * there should be a way to add new modes to hamlib-supported radios that are outside the common modes we provide.
