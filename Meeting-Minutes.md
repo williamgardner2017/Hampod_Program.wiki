@@ -192,3 +192,56 @@ Location: Lakeside 2
     * This would include saying what other C files are included with this plugin
   * C files are used to add hamlib commands like new modes to the plugin and can have multiple per plugin
     * there should be a way to add new modes to hamlib-supported radios that are outside the common modes we provide.
+
+## Meeting Four
+Date September 19th, 2:00 PM
+
+Attending: William Gardner, Perez Brendan, Evan Slater, Simoni Mario, Wayne Paget (through teams) 
+
+Location: F105 A
+* Feedback
+  * Milestones are not SMART (acronym)
+  * Wording is sort of value
+  * What does structure mean (answer: for the file structure)
+  * Design all components meaning: 
+    * Need to have both hardware and software block diagram
+    * Ambiguous
+  * Main feedback is wording is vague, meaning it could mean numerous things. 
+  * What is missing is list of features and requirements. 
+  * Thinking about all tasks in a SMART way
+    * What is JUnit mean
+    * What does getting nanopi connected to radio
+  * Think about defining many of these
+  * Get list of features and requirements done (they are) 
+* PlantUML
+  * Functionality
+    * Basic functionality
+      * Hampod is the device
+      * When you plug it in, hampod will get feedback from the radio
+      * What you do with it, supply power, on start up, install all the required software
+      * Find radios, manual plug in
+      * Plugin will be formatted to give instruction
+    * User interface within the diagram
+    * Need audio returned to user
+* Block Diagram
+  * Input for power (12 volt DC input)
+    * Keep it the same to rob
+    * Also allows it to be transportable
+    * Consistency is key :)
+    * Mention of dropping down to 5V
+    * Ability for reverse polarity protection
+    * WIP moment
+  * IO Stuff
+    * Keeping backwards compatibility
+    * Serial RS232 and USB
+    * NanoPi has two USB pin headers, one usb exists on actual pcb
+    * Make general compatability feature
+    * Feedback: Need to account for future of amateur radio ports (USB-C?)
+  * Audio
+    * Already has line out
+    * Go through 1 watt speaker amplifier
+    * Headphone jack
+    * Need to account for headphones
+      * Bluetooth? 
+    * NanoPi does not have wireless communication
+    
