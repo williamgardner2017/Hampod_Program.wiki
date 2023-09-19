@@ -244,4 +244,19 @@ Location: F105 A
     * Need to account for headphones
       * Bluetooth? 
     * NanoPi does not have wireless communication
-    
+  * Custom PCB that is hat or connected by ribbon
+  * Feedback
+    * Think about what will be easier for hobbyists to assemble. 
+* Good comments
+  * Documenting everything down
+  * Working early on it
+  * Team is quite agile
+* Team questions
+  * William contributed adapter concept
+  * Evan contributed with the third party plugins in Python and how C and Python would communicate with each other. 
+    * Python needs to be easy for user to understand
+  * Big concern is the communication between C and Python
+    * C can pipe, can Python? 
+    * "How are you going to ramp up your expertise for these?" ~Simoni
+  * Share what you're doing (example: what is considered firmware and program? where is that divide?)
+  * What requirements do you have for the interface? 
