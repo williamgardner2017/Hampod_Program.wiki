@@ -1,12 +1,14 @@
 # Milestone 1: Design
 ## Goal
-* Design all components (that we know of)
+* Create initial blueprints/designs/plans for each of the core components of the project 
 ## Plot/Agenda/Lore
-* High level archietecture
+* High-level architecture
+  * Create the high-level UML Diagram for the software focusing on the relationship of the core components rather than specific functionality. 
 * Hardware schematic
 * Flow Diagram ... for the whole product
 * Get info on radio output
 * Python or C
+  * Create a plan for which parts of the software should be programed in C and which parts should be programed in Python.
 * Instruction Mapping
 * Block hardware diagram
 ## Due Date
