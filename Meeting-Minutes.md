@@ -264,6 +264,11 @@ Location: F105 A
 ## Meeting Five
 
 ## Meeting Six
+date: September 26th, 2:00 PM - 3:00 PM
+
+Attending: William Gardner, Simoni, Perez Brendan, Evan Slater
+
+Location: F105 A
 * Feedback
   * What is Junior study
   * What does "Learning stuff" and coming back from it mean
@@ -280,4 +285,38 @@ Location: F105 A
   * Liked the "Create a high level..."
   * What are core components? 
     * core components, more like desired functionality. Gottem
+  * What are the core components hierarchy? 
+    * Firmware
+      * User interface
+        * Keypad
+        * Audio
+      * IO
+        * Serial
+        * USB
+    * Radio interface
+    * Plugin interface
+  * Its about sending a discussion ~Simoni
+* Pipe
+  * Software would write to pipe, and firmware would read pipe
+  * Central firmware possibly? 
+  * What is minimal amount of effort to test pipe? 
+  * Waits for keypad signal. 
+* NanoPi
+  * Components of Linux accessible? 
+    * Possibly, assuming it would (parallel computing)
+  * When Simoni thinks of Nano, he thinks of small, reduced, less resources
+    * Needs to be aware of limitations
+  * Padgett states that if NanoPi doesn't work, there are 
+* Hamlib
+  * Create several questions to ask while 
+* Hampod instruction
+  * Excel spreadsheet questions are great
+  * There is overlap on the manuals
+  * Look at need
+  * Do validation of all instructions
+    * Ask if there is a better way to do this. 
+    * Understand the list better
+* Milestone SMART
+  * Goal is Milestone overview
+
   
