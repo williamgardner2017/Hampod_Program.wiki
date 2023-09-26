@@ -260,3 +260,24 @@ Location: F105 A
     * "How are you going to ramp up your expertise for these?" ~Simoni
   * Share what you're doing (example: what is considered firmware and program? where is that divide?)
   * What requirements do you have for the interface? 
+
+## Meeting Five
+
+## Meeting Six
+* Feedback
+  * What is Junior study
+  * What does "Learning stuff" and coming back from it mean
+  * What does current progress mean? 
+  * Vague
+  * Need to be more specific
+  * What do you need to learn Evan? 
+    * Need to learn initial HamPod
+    * Learn what the core goals of the project that were decided on last year
+    * Understand what the current functionality of the original Hampod v1.0
+      * Simoni liked that, specific enough to understand what the goal is.
+  * What are the initial models
+    * Evan comments that points 4 and beyond were created week one as an "overall category."
+  * Liked the "Create a high level..."
+  * What are core components? 
+    * core components, more like desired functionality. Gottem
+  
