@@ -326,7 +326,7 @@ Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni, Ro
 
 Location: F105A
 
-* Buttons and Modes
+* Buttons and Modes (And keyboards...)
   * Talked about switching modes
   * Change mode set up slightly
   * Mode select state
@@ -349,3 +349,10 @@ Location: F105A
   * Users that have used Hampod much, they began memorizing the layout
     * Don't always have to refer to manual
     * MINIMAL CHATTER (Only when you're doing something not common)
+    * Minimal amount of response
+  * Can possibility forget what state it is
+    * Possibly have button to state current mode
+  * Make it an option to input keyboard
+  * Have keypad timeout in configuration menu (after x time, take you out back to normal mode)
+    * Setting in config to alter the timeout or just disable
+* 
