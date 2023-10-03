@@ -355,4 +355,19 @@ Location: F105A
   * Make it an option to input keyboard
   * Have keypad timeout in configuration menu (after x time, take you out back to normal mode)
     * Setting in config to alter the timeout or just disable
-* 
+* Hampod Bootup Process
+  * LED indicates on
+  * Lets them know which radio is connected
+  * Continuously pull every second from the radio
+  * Go into main loop to wait for send/receive
+    * Varies from manufacturer
+    * Some encoders will automatically output data and some won't
+  * Most of the original initialization was automatically set up
+* Has all the protocols
+  * Almost all manufacturers have the protocols and queries
+  * Hamlib possibly? 
+* Radio output
+  * ICOM is hex
+    * But varies between radios
+    * Original sends ID and get model back
+    
