@@ -319,4 +319,33 @@ Location: F105 A
 * Milestone SMART
   * Goal is Milestone overview
 
-  
+## Meeting Seven
+date: October 3rd, 2:00 PM - 3:00 PM
+
+Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni, Rob Santello
+
+Location: F105A
+
+* Buttons and Modes
+  * Talked about switching modes
+  * Change mode set up slightly
+  * Mode select state
+  * Paging gives convenience of having a lot more modes available
+  * Rob says if key layout is more efficient, use it
+    * He came up with the original on the fly
+  * One long press will typically take
+  * Minimal key stroke, but likes the flexibility. 
+    * Can always expand keypad from numberpad to small qwerty board. 
+  * Show the keypad setup with users. 
+  * History
+    * Computer industry has changed
+    * Many Hampod users don't want to fire up a computer
+      * Not having to play around with programs
+    * Reason Hampod came along with simplicity, more rapid
+    * Starts to become mushy between a hampod with keyboard and computer
+    * When Rob created the drivers for the K3, tried to mimic the button layout
+      * Changed with ICOM and Yaesu
+      * There is however stuff that is consistent
+  * Users that have used Hampod much, they began memorizing the layout
+    * Don't always have to refer to manual
+    * MINIMAL CHATTER (Only when you're doing something not common)
