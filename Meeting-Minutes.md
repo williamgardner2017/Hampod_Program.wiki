@@ -371,3 +371,48 @@ Location: F105A
     * But varies between radios
     * Original sends ID and get model back
     
+## Meeting Eight
+date: October 10th, 2:00 PM - 3:00 PM
+
+Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni, Rob Santello
+* Make sure to add all details in the memo notes
+  * Action items for next week
+* Tasks
+  * Write serial firmware should be SMART
+  * What are you going to do differently for clocking in more time
+    * Last few weeks have been planning
+    * Up ahead consists of much more physical work
+  * Adjust tasks accordingly with schedule
+* High level UML
+  * Skeleton code Evan created
+  * Main files include: 
+    * File for firmware communication (make softer on software side) ( )
+    * State control - Bootup mode, modes, modes, modes, etc
+      * UML Diagrams don't show state flow
+      * UML is to show whos calling who
+      * State control is triggered on when user is pressing a button
+      * Issue: Overall state control should be calling firmware communication
+      * Hampod needs to send and receive to and from radio
+        * mutex lock
+        * Kick off threads
+        * State is the top level
+  * Arrows? 
+    * Solid arrow = has object of that
+    * Star = Multiple
+    * ? = who is holding mode
+    * Dashed lines = Doesn't hold it but refers to it
+      * Reads from it, but does not store it
+    * Have state control holding the modes
+    * Reason for confusion - Not all radios will use all modes
+  * Modes? 
+    * These refer to the mode of the HamPod
+    * Mainly asking about the structure of the Hampod
+    * Have state changing modes
+    * Have another state communicating with the radio (depends on the mode)
+    * Calling modes needs to be ambiguous
+      * Function points a possibility
+      * Have it in a way where user can go in and easily understand how it works
+    * How far down the rabbit hole until structure doesn't fit the problem anymore (modes, radio objects, more modes, more objects) (the mode experience)
+    * If I had a nickel for every time someone says mode... 
+    * Rather than starting from general going to specifics
+      * Begin missing things, leading to reorganization of the system
