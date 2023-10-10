@@ -419,3 +419,47 @@ Location: F105A
     * If I had a nickel for every time someone says mode... 
     * Rather than starting from general going to specifics
       * Begin missing things, leading to reorganization of the system
+* Firmware
+  * Dotted blue line is different process
+  * Threads exist to avoid blocking
+    * Have serial communication
+  * Software will interrupt through two pipes
+  * Thread waits for it to get something
+    * Send it to queue
+    * Firmware will read and decode from queue
+  * Feedback
+    * Have a particular example
+      * Hampod is talking to radio
+      * Sending data
+      * In same nanosecond, user pushes button
+    * Setup state of the firmware
+  * Firmware controller is the main state (main loop)
+    * Got child thread
+    * Pipes go to the main software
+    * Is software interface sending commands? 
+      * Do this
+    * Can queue them up so multiple commands can be hit
+      * Label other as input queue
+  * Three processes down below
+    * Keypad, audio, serial
+    * No blocking
+    * Continuously sending data
+    * Time sharing in a controlled way
+    * Processes are buffered in same way
+  * Devils always in the details he said
+  * Missing features?
+    * Features seem to all be there
+    * Linux commands are all there
+  * How are you going to handle communication
+    * Serial communication
+      * Get it formatted 
+  * If there is decision making process, place it in the software
+  * Test this design! 
+## Meeting Nine
+Date: October ___, 2:00 PM - 3:00 PM
+
+Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni
+
+Location: F105A
+
+
