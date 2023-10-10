@@ -1,5 +1,5 @@
 ## Meeting one
-date: September 9th, 4:00 PM - 5:00 PM
+Date: September 9th, 4:00 PM - 5:00 PM
 
 Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater
 
@@ -119,7 +119,7 @@ Location: F105 A
   * Could show it as a proposal. 
 
 ## Meeting Three
-Date September 17th, 4:00 PM
+Date: September 17th, 4:00 PM
 
 Attending: William Gardner, Perez Brendan, Evan Slater
 
@@ -194,7 +194,7 @@ Location: Lakeside 2
     * there should be a way to add new modes to hamlib-supported radios that are outside the common modes we provide.
 
 ## Meeting Four
-Date September 19th, 2:00 PM
+Date: September 19th, 2:00 PM
 
 Attending: William Gardner, Perez Brendan, Evan Slater, Simoni Mario, Wayne Paget (through teams) 
 
@@ -264,7 +264,7 @@ Location: F105 A
 ## Meeting Five
 
 ## Meeting Six
-date: September 26th, 2:00 PM - 3:00 PM
+Date: September 26th, 2:00 PM - 3:00 PM
 
 Attending: William Gardner, Simoni, Perez Brendan, Evan Slater
 
@@ -320,7 +320,7 @@ Location: F105 A
   * Goal is Milestone overview
 
 ## Meeting Seven
-date: October 3rd, 2:00 PM - 3:00 PM
+Date: October 3rd, 2:00 PM - 3:00 PM
 
 Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni, Rob Santello
 
@@ -372,9 +372,12 @@ Location: F105A
     * Original sends ID and get model back
     
 ## Meeting Eight
-date: October 10th, 2:00 PM - 3:00 PM
+Date: October 10th, 2:00 PM - 3:00 PM
 
-Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni, Rob Santello
+Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni
+
+Location: F105A
+
 * Make sure to add all details in the memo notes
   * Action items for next week
 * Tasks
