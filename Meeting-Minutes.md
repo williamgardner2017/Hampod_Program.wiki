@@ -455,11 +455,34 @@ Location: F105A
       * Get it formatted 
   * If there is decision making process, place it in the software
   * Test this design! 
-## Meeting Nine
-Date: October ___, 2:00 PM - 3:00 PM
 
-Attending: William Gardner, Wayne Pagett, Perez Brendan, Evan Slater, Simoni
+## Meeting Nine
+Date: October 17th, 2:00 PM - 3:00 PM
+
+Attending: William Gardner, Perez Brendan, Evan Slater, Simoni
 
 Location: F105A
+* NanoPi and Hamlib
+  * Research memos
+    * have a journal to write down memory of things done
+    * websites looked at
+  * Wait for os to be given
+  * Do not go down path of not used os
 
-
+* Firmware
+  * Did you walk through step by step or validate it with teammates. 
+    * Are there any holes in the process of firmware
+* State Diagram
+  * Standard modes would sent data to be said to hampod
+  * What all a standard mode is allowed to do? 
+    * Letters used for next/previous page and increment/decrement value
+  * Intuitive Change
+  * User testing 
+  * Plan to learn C for communication with firmware
+    * Ability to change minimum amount of files
+  * Want to compare 
+  * What kind of model should be used for firmware and state diagrams
+    * Handshaking? Token-sharing? 
+  * Break down to hierarchy? Would help. 
+* Gotten to point where complexity has increased. 
+* Need to start planning how to handle all information. 
