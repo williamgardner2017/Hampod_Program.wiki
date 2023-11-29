@@ -1,3 +1,4 @@
+# Term 1
 ## Meeting one
 Date: September 9th, 4:00 PM - 5:00 PM
 
@@ -486,3 +487,34 @@ Location: F105A
   * Break down to hierarchy? Would help. 
 * Gotten to point where complexity has increased. 
 * Need to start planning how to handle all information. 
+
+# Term 2
+## Meeting one
+Date: November 29th, 10:00 AM - 11:00 PM
+
+Attending: William Gardner, Perez Brendan, Evan Slater, Simoni, Rob Santello
+
+Location: F105A
+* Quarter Plan
+  * Competent
+  * Everything is laid out
+* Documentation
+  * Have you thought about place to source code? 
+    * Github
+  * Put PCB files up there on the documentation
+    * Yes, since it might possibly be sold as a kit
+  * Possibly different levels for stakeholders
+    * No need to withhold information
+* No Weekly Report
+  * Sprint Plan and Quarter Report prime information holder
+  * Do status category column (Complete, partially complete, and not started)
+* Where do you want to be by Christmas break? 
+  * Follow the sprint plan
+    * Firmware and software connected
+    * Hamlib connection
+    * Save files
+* Config Mode: Where there things you wanted to add that were not there
+  * No, not any comments about anything missing
+  * Speech was the only criticism
+  * Stakeholders have never had any other option thus why no feedback
+* Weird stuff won't catch it all. As a minimum get it working so people can expand it all. 
