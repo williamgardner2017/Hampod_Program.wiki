@@ -8,7 +8,9 @@ The Hampod is a device that allows blind and visually impaired operators to be a
 
 ## Context
 
-So why was the Hampod project initiated. Well, for two reasons. For one, several of us needed a Senior project to complete during our Senior Year at Rose-Hulman Institute of Technology, and this project came to fruition through the advisor of the Rose-Tech Radio Club. Secondly, the original Hampod was created by Mr. Santello. Due to his vision loss, Mr. Santello prompted us to create a base open-source project that can be DIY as well as developed upon. 
+The original Hampod, created by Mr. Santello, served as a solution for blind and visually impaired operators, bridging the accessibility gap within the Amateur Radio station community. However, there were several challenges that ultimately led to its end of life. For starters, the deteriorating vision of the creator became an issue, specifically for the production department. Additionally, the difficulty in sourcing the components posed serious obstacles. Regarding the actual device components, due to available technology, inability to save user preferences, the constraint of having only two firmware options, and the lack of being able to alter text-to-speech settings were all issues. These problems prompted the need for an updated version that could address these issues and offer an enhanced user experience. 
+
+So why was the Hampod project initiated? Well, for one as stated above, the life of the Hampod needed to be extended. Secondly, several of us needed a Senior project to complete during our Senior Year at Rose-Hulman Institute of Technology, and this project came to fruition through the advisor of the Rose-Tech Radio Club. 
 
 Pages: 
 https://hampod.com/
