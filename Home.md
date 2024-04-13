@@ -12,6 +12,13 @@ The original Hampod, created by Mr. Santello, served as a solution for blind and
 
 So why was the Hampod project initiated? Well, for one as stated above, the life of the Hampod needed to be extended. Secondly, several of us needed a Senior project to complete during our Senior Year at Rose-Hulman Institute of Technology, and this project came to fruition through the advisor of the Rose-Tech Radio Club. 
 
+## Requirements
+There were several requirements the team made in order to solve the issues of the original Hampod. 
+
+### Ability to be DIY
+By utilizing both affordable materials and an easy-to-follow construction process, the Hampod will solve the original issues related to components. 
+
+
 ## Disclaimers
 
 Please note that what was completed during this project might have slight errors, that need to be tweaked, both in the hardware and software. Our Team only had an ICOM 7300 and Kenwood TS2000 to test the system on. 
