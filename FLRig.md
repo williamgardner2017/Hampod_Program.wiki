@@ -1,3 +1,4 @@
+<POSSIBLY REMOVE>
 FLRig is a specific software application that utilizes Hamlib as its underlying library. It focuses on providing a user-friendly graphical interface for radio control, primarily for radios compatible with the Yaesu CAT (Computer Aided Transceiver) protocol. FLRig is part of the larger open-source FL suite of applications developed for amateur radio.
 
 Key features of FLRig include:
