@@ -1,7 +1,6 @@
-5 Universal modes
+#5 Universal modes
 * Normal
 * Frequency Enter
-* Set 
 * DTF
 * Configeration 
 
