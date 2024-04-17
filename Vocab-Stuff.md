@@ -33,7 +33,7 @@ The following is a dictionary for words frequently used both in the Hampod docum
 * Lower sideband (LSB) - 
 
 ## M
-
+* Mode - A set of commands that are placed together within a common area of operation in the Hampod
 ## N
 
 ## O
