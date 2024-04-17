@@ -19,13 +19,8 @@ Acsess to each of the default modes is positioned the same between keypads
 Open to be set to new modes
 
 ## Creating New Modes
-
-List of things to be done inorder to add in a new mode
-1) Create a file with the following
-   * A non-static function for creating the Mode struct for the mode
-   * A function that handles the key presses for the command 
-   * A free function that is placed within said Mode struct to free it //May be removed
-
-2) Go to the ModeRounting file and do the following
-   * increment the modeCount by 1
-   * add in a new case to the bottom of the getModeFromSelection() that follows the pattern of the other existing modes
+inorder to create a new mode, a .c file and a .h file need to be placed into the modes folder. There are a few requirement for theses files (this could be better worded).
+1) the file name must follow the format `\<name\>Mode.c` and `\<name\>Mode.h`
+2) the c file must have `#include "\<name\>Mode.h"` at the top
+3) the .h file must have `#include "Mode.h"`
+4) a load mode function with the format `Mode* \<name\>Load()` must exist which creates and populates a Mode struct. Look at other existing modes for reference
