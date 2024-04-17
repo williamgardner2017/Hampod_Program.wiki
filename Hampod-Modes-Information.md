@@ -5,18 +5,31 @@
 
 
 ## Context
+The Original Hampod consisted of several internal Modes of operation. The available Modes and how they were mapped differed for each radio both in terms of use and how to navigate to them.
 
-The original Hampod consisted of several modes that allowed for features to be mapped to. The modes were different for each radio (since each contained their own set of features). Since the Hampod project uses Hamlib for the support of rigs, these modes had to be integrated together in a way that made sense. 
+The new Hampod still has internal Modes of operations but they have been redesigned to allow for easy expansion and addition of new modes along with easier navigation of modes.
 
-Currently there are 4 default modes: 
+_The original Hampod consisted of several modes that allowed for features to be mapped to. The modes were different for each radio (since each contained their own set of features). Since the Hampod project uses Hamlib for the support of rigs, these modes had to be integrated together in a way that made sense. _
+
+By default, there are 5 modes:
 * Normal Mode
 * Frequency Enter Mode
 * DTMF Mode
 * Configuration Mode 
+* Monitoring Mode
 
-Access to each of the default modes is positioned the same between keypads 
+## Navigation between modes 
+By pressing and holding B with shift 0, you will go into Mode Select state:
 
-Open to be set to new modes
+In this state, using the number keys, you will be able to select specific modes to navigate to.
+
+In the case where there are more than 9 modes, the C and D keys will change what mode page you are on
+
+Pressing * and then pressing a number key will output what mode is at that number
+
+Pressing and holding * will output what mode each number corresponds to
+
+Pressing # will output instructions. 
 
 ## Creating New Modes
 In inorder to create a new mode, a .c file and a .h file need to be placed into the modes folder. There are a few requirements for these files (this could be better worded).
