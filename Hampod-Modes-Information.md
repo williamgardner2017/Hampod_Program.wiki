@@ -2,7 +2,10 @@
 
 ## Introduction
 
-
+This page attempts to provide any information regarding the modes for the Hampod Project. This includes information including: 
+* What the modes are
+* A list of currently implemented modes and what each does. 
+* How to implement new modes into the Hampod. 
 
 ## Context
 The Original Hampod consisted of several internal Modes of operation. The available Modes and how they were mapped differed for each radio both in terms of use and how to navigate to them.
