@@ -21,6 +21,10 @@ By default, there are 5 modes:
 * Configuration Mode 
 * Monitoring Mode
 
+The Software for the Hampod has all the user interface it currently needs to function as intended. This includes a standardized navigation menus, the ability to load up any radio that is supported by Hamlib when turning on the Hampod, allowing users to create and load up save files to be able to quickly load in radios and set up their preferred configs setting and Hotkeys, a system to navigate through the different modes, and a hotkey system that allows for users to bypass the mode navigation and go directly to a pre-selected mode. 
+Currently four modes have been created, Normal, DTMF, Frequency enter, and Configs/Setting. The overall design/style of the modes is as follows. A public function that creates a Mode object and any needed meta data to be used by the rest of the system. A main function that is passed in what key is pressed and the needed radio information, a function for properly destroying the mode object, and two optional functions for both entering and exiting the mode. 
+
+
 ## Navigation between modes 
 By pressing and holding B with shift 0, you will go into Mode Select state:
 
