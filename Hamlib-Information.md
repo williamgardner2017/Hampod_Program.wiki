@@ -1,4 +1,4 @@
-# Hampod Project Modes
+# Hampod Project Hamlib
 
 ## Introduction
 
