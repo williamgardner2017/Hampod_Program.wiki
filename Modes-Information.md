@@ -56,7 +56,7 @@ Button Mapping:
 Button Mapping: 
 |   | Monitor Value              |
 |---|----------------------------|
-| 0 |                            |
+| 0 | N/A                        |
 | 1 | Frequency                  |
 | 2 | VFO                        |
 | 3 | Transceive Mode            |
