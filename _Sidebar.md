@@ -22,8 +22,10 @@
 ## Archived Designs and Documents
 [Firmware, Hampod, Plugin Communication](https://github.com/williamgardner2017/Hampod_Program/wiki/(DEPRECIATED)-High-level-layout-of-how-firmware,-hampod,-and-plugins-communicate)
 
-[MDS410 Agendas](https://github.com/williamgardner2017/Hampod_Program/wiki/MDS410%E2%80%9001-%E2%80%90-Agendas)
+[MDS410 Agendas](https://github.com/williamgardner2017/Hampod_Program/wiki/(2023%E2%80%902024)-MDS410%E2%80%9001-%E2%80%90-Agendas)
 
-[Milestones](https://github.com/williamgardner2017/Hampod_Program/wiki/Milestones)
+[Meeting Minutes](https://github.com/williamgardner2017/Hampod_Program/wiki/(2023%E2%80%902024)-Meeting-Minutes)
+
+[Milestones](https://github.com/williamgardner2017/Hampod_Program/wiki/(2023%E2%80%902024)-Milestones)
 
 [Radio and Mode Interaction Planning](https://github.com/williamgardner2017/Hampod_Program/wiki/(DEPRECIATED)-Radio-and-Mode-Interaction-Planning)
