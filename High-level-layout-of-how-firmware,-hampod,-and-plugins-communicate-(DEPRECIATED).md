@@ -1,3 +1,5 @@
+!IMPORTANT! THIS IS A DEPRECIATED DESIGN CHOICE. THE HAMPOD PROJECT NO LONGER USES THIS. 
+
 [Plugins, Firmware, and Software interface UML](http://www.plantuml.com/plantuml/uml/POyzQiGm48LxdM9GjIbqXR0Xov9q9ZXiFQ29BQ8V8ur9VFlO5l4OkvAAxxtlpRKmPXw3LtUNmmCpWJ6UljYOPz0VDFW9BgzF6jumDCcg-inCTbrVePVolH9RWMhysBt7FGIwpHYBHtOfWYjWKoIuD1FtAPxQXIPe-vaMKCP1jOZibdxYEkYHtH8KeOQMVldkFAd_pt8RMhWX8t3QO5eCdyEk_v0GieQ5FznmsdDMoQehHJi6_mS0)
 <br>
 [PNG version of above diagram](https://www.plantuml.com/plantuml/png/POyzQiGm48LxdM9GjIbqXR0Xov9q9ZXiFQ29BQ8V8ur9VFlO5l4OkvAAxxtlpRKmPXw3LtUNmmCpWJ6UljYOPz0VDFW9BgzF6jumDCcg-inCTbrVePVolH9RWMhysBt7FGIwpHYBHtOfWYjWKoIuD1FtAPxQXIPe-vaMKCP1jOZibdxYEkYHtH8KeOQMVldkFAd_pt8RMhWX8t3QO5eCdyEk_v0GieQ5FznmsdDMoQehHJi6_mS0)
