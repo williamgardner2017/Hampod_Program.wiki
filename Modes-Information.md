@@ -51,6 +51,24 @@ Button Mapping:
 | 8 | Get VOX Gain        | Set VOX Gain        | Get Microphone Gain        | Set Microphone Gain        | Get RF Power               | Set RF Power               |
 | 9 | Get VOX Delay       | Set VOX Delay       | Get Audio Balance          | Set Audio Balance          | Get Standing Wave Ratio    | Set Standing Wave Ratio    |
 
+### Monitoring Mode
+
+Button Mapping: 
+|   | Monitor Value              |
+|---|----------------------------|
+| 0 |                            |
+| 1 | Frequency                  |
+| 2 | VFO                        |
+| 3 | Transceive Mode            |
+| 4 | Radio Mode                 |
+| 5 | RIT Offset                 |
+| 6 | XIT Offset                 |
+| 7 | Tuning Step                |
+| 8 | RF Level                   |
+| 9 | Squelch Function           |
+| * | *Stop all monitoring*      |
+| # | *Inquiry button functions* |
+
 ## Navigation between modes 
 By pressing and holding B with shift 0, you will go into Mode Select state:
 
