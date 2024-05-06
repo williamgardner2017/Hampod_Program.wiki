@@ -32,18 +32,18 @@ As stated above, there are five modes. This section will cover what each does an
 DESCRIBE NORMAL MODE. 
 
 Button Mapping: 
-|   | S0 H0               | S0 H1               | S1 H0                      | S1 H1                      | S2 H0                      | S2 H1                      |   |
-|---|---------------------|---------------------|----------------------------|----------------------------|----------------------------|----------------------------|---|
-| 0 | Get Noise Reduction | Set Noise Reduction | Get Compression            | Set Compression            | Get Tone Control           | Set Tone Control           |   |
-| 1 | Get VFO A Frequency | Get Current VFO     | Get VFO B Frequency        | Set Current VFO            | Get VFO C Frequency        | N/A                        |   |
-| 2 | Get Current Mode    | Set Mode            | Get Current Width          | Set Width                  | Get VFO Lock               | Set VFO Lock               |   |
-| 3 | Get PTT Status      | Set PTT Status      | Get Passband Tuning Input  | Set Passband Tuning Output | Get Passband Tuning Output | Set Passband Tuning Output |   |
-| 4 | Get RIT Status      | Set RIT Status      | Get RIT Offset             | Set RIT Offset             | Get Noise Blanker          | Set Noise Blanker          |   |
-| 5 | Get XIT Status      | Set XIT Status      | Get XIT Offset             | Set XIT Offset             | Get Squelch Control        | Set Squelch Control        |   |
-| 6 | Get IF Shift        | Set IF Shift        | Get Automatic Gain Control | Set Automatic Gain Control | Get Squelch                | Set Squelch                |   |
-| 7 | Get VOX Status      | Set VOX Status      | Get Audio Frequency        | Set Audio Frequency        | Get Radio Frequency        | Set Radio Frequency        |   |
-| 8 | Get VOX Gain        | Set VOX Gain        | Get Microphone Gain        | Set Microphone Gain        | Get RF Power               | Set RF Power               |   |
-| 9 | Get VOX Delay       | Set VOX Delay       | Get Audio Balance          | Set Audio Balance          | Get Standing Wave Ratio    | Set Standing Wave Ratio    |   |
+|   | S0 H0               | S0 H1               | S1 H0                      | S1 H1                      | S2 H0                      | S2 H1                      |
+|---|---------------------|---------------------|----------------------------|----------------------------|----------------------------|----------------------------|
+| 0 | Get Noise Reduction | Set Noise Reduction | Get Compression            | Set Compression            | Get Tone Control           | Set Tone Control           |
+| 1 | Get VFO A Frequency | Get Current VFO     | Get VFO B Frequency        | Set Current VFO            | Get VFO C Frequency        | N/A                        |
+| 2 | Get Current Mode    | Set Mode            | Get Current Width          | Set Width                  | Get VFO Lock               | Set VFO Lock               |
+| 3 | Get PTT Status      | Set PTT Status      | Get Passband Tuning Input  | Set Passband Tuning Output | Get Passband Tuning Output | Set Passband Tuning Output |
+| 4 | Get RIT Status      | Set RIT Status      | Get RIT Offset             | Set RIT Offset             | Get Noise Blanker          | Set Noise Blanker          |
+| 5 | Get XIT Status      | Set XIT Status      | Get XIT Offset             | Set XIT Offset             | Get Squelch Control        | Set Squelch Control        |
+| 6 | Get IF Shift        | Set IF Shift        | Get Automatic Gain Control | Set Automatic Gain Control | Get Squelch                | Set Squelch                |
+| 7 | Get VOX Status      | Set VOX Status      | Get Audio Frequency        | Set Audio Frequency        | Get Radio Frequency        | Set Radio Frequency        |
+| 8 | Get VOX Gain        | Set VOX Gain        | Get Microphone Gain        | Set Microphone Gain        | Get RF Power               | Set RF Power               |
+| 9 | Get VOX Delay       | Set VOX Delay       | Get Audio Balance          | Set Audio Balance          | Get Standing Wave Ratio    | Set Standing Wave Ratio    |
 
 ## Navigation between modes 
 By pressing and holding B with shift 0, you will go into Mode Select state:
