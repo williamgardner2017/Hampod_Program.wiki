@@ -11,9 +11,11 @@
 [Startup Process Information](https://github.com/williamgardner2017/Hampod_Program/wiki/Startup-Process-Information)
 
 ## Miscellaneous
-[]
+[Features to Improve](https://github.com/williamgardner2017/Hampod_Program/wiki/Features-to-Improve)
 [Vocab Stuff](https://github.com/williamgardner2017/Hampod_Program/wiki/Vocab-Stuff)
 
 ## Archived Designs and Documents
-[Radio and Mode Interaction Planning](https://github.com/williamgardner2017/Hampod_Program/wiki/Radio-and-Mode-Interaction-Planning-(DEPRECIATED))
-[]
+[Firmware, Hampod, Plugin Communication](https://github.com/williamgardner2017/Hampod_Program/wiki/(DEPRECIATED)-High-level-layout-of-how-firmware,-hampod,-and-plugins-communicate)
+[MDS410 Agendas](https://github.com/williamgardner2017/Hampod_Program/wiki/MDS410%E2%80%9001-%E2%80%90-Agendas)
+[Milestones](https://github.com/williamgardner2017/Hampod_Program/wiki/Milestones)
+[Radio and Mode Interaction Planning](https://github.com/williamgardner2017/Hampod_Program/wiki/(DEPRECIATED)-Radio-and-Mode-Interaction-Planning)
