@@ -21,6 +21,9 @@
 #### Serial
 
 ### NanoPi Neo
+PROVIDE LINK TO NANOPI WIKI
+
+## Hardware Schematic
 
 
 
