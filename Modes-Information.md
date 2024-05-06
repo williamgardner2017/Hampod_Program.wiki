@@ -29,7 +29,13 @@ Currently four modes have been created, Normal, DTMF, Frequency enter, and Confi
 As stated above, there are five modes. This section will cover what each does and the default button mapping of each. 
 
 ### Normal Mode
-DESCRIBE NORMAL MODE. 
+Normal Mode is the default starting mode. This mode contains most of the important rig features including functionality like getting/setting the rig mode (CW, LSB, USB) or getting/setting the RIT Status. 
+
+On the keypad, each number button contains several options. In order to 
+
+Once a function is called, the shift value returns to 0. You will need to shift back in order to call that function again. 
+
+Hamlib information for Normal Mode can be found here: 
 
 Button Mapping: 
 |   | S0 H0               | S0 H1               | S1 H0                      | S1 H1                      | S2 H0                      | S2 H1                      |
