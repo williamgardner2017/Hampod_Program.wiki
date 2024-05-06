@@ -28,6 +28,25 @@ Currently four modes have been created, Normal, DTMF, Frequency enter, and Confi
 ## Mode Details
 As stated above, there are five modes. This section will cover what each does and the default button mapping of each. 
 
+### Frequency Mode
+DESCRIBE HERE
+
+Button Mapping: 
+|   | Button Function |
+|---|-----------------|
+| 0 | *Input*         |
+| 1 | *Input*         |
+| 2 | *Input*         |
+| 3 | *Input*         |
+| 4 | *Input*         |
+| 5 | *Input*         |
+| 6 | *Input*         |
+| 7 | *Input*         |
+| 8 | *Input*         |
+| 9 | *Input*         |
+| * | *Decimal*       |
+| # | *Enter value*   |
+
 ### Normal Mode
 Normal Mode is the default starting mode. This mode contains most of the important rig features including functionality like getting/setting the rig mode (CW, LSB, USB) or getting/setting the RIT Status. 
 
