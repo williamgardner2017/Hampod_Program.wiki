@@ -1,6 +1,8 @@
 # Overview
 [Home](https://github.com/williamgardner2017/Hampod_Program/wiki)
 
+[Installation](https://github.com/williamgardner2017/Hampod_Program/wiki/Installation-Process)
+
 # Component Details
 ## Hardware
 [Hardware Information](https://github.com/williamgardner2017/Hampod_Program/wiki/Hardware-Information)
