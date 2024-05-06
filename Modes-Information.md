@@ -28,6 +28,11 @@ Currently four modes have been created, Normal, DTMF, Frequency enter, and Confi
 ## Mode Details
 As stated above, there are five modes. This section will cover what each does and the default button mapping of each. 
 
+### Config Mode
+DESCRIBE HERE
+
+Button Mapping: 
+
 ### Frequency Mode
 DESCRIBE HERE
 
