@@ -36,6 +36,8 @@ Button Mapping:
 ### Frequency Mode
 Frequency Mode allows a user to change the currently displayed frequency on their rig. The button layout of Frequency Mode is straightforward. Buttons 0-9 act as the numbers to input, button '*' acts as a decimal point, and button '#' enters the value from the keypresses. 
 
+For more information about the Hamlib functions being utilized in Frequency Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#frequency-mode). 
+
 #### Example Usage
 Let's say you want to change the current frequency of 45.000 Mhz on your ICOM7300 to 43.575 Mhz. You would then press: 
 1. Press '4'. 
@@ -64,8 +66,6 @@ The entered frequency should change the displayed frequency. The test-to-speech 
 | * | *Decimal*       |
 | # | *Enter value*   |
 
-For more information about the Hamlib functions being utilized in Frequency Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#frequency-mode). 
-
 ### Normal Mode
 Normal Mode is the default starting mode. This mode contains most of the important rig features including functionality like getting/setting the rig mode (CW, LSB, USB) or getting/setting the RIT Status. 
 
@@ -73,7 +73,7 @@ On the keypad, each number button contains several options. In order to
 
 Once a function is called, the shift value returns to 0. You will need to shift back in order to call that function again. 
 
-Hamlib information for Normal Mode can be found here: 
+For more information about the Hamlib functions being utilized in Normal Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#normal-mode). 
 
 #### Button Mapping
 |   | S0 H0               | S0 H1               | S1 H0                      | S1 H1                      | S2 H0                      | S2 H1                      |
@@ -89,9 +89,9 @@ Hamlib information for Normal Mode can be found here:
 | 8 | Get VOX Gain        | Set VOX Gain        | Get Microphone Gain        | Set Microphone Gain        | Get RF Power               | Set RF Power               |
 | 9 | Get VOX Delay       | Set VOX Delay       | Get Audio Balance          | Set Audio Balance          | Get Standing Wave Ratio    | Set Standing Wave Ratio    |
 
-For more information about the Hamlib functions being utilized in Normal Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#normal-mode). 
-
 ### Monitoring Mode
+
+For more information about the Hamlib functions being utilized in Monitoring Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#monitoring-mode). 
 
 #### Button Mapping
 |   | Monitor Value              |
@@ -108,8 +108,6 @@ For more information about the Hamlib functions being utilized in Normal Mode, r
 | 9 | Squelch Function           |
 | * | *Stop all monitoring*      |
 | # | *Inquiry button functions* |
-
-For more information about the Hamlib functions being utilized in Monitoring Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#monitoring-mode). 
 
 ## Navigation between modes 
 By pressing and holding B with shift 0, you will go into Mode Select state:
