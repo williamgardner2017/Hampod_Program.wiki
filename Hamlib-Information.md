@@ -13,9 +13,9 @@ Key features of Hamlib include:
 - Software development support: Hamlib provides programming language bindings for multiple languages, making it easier for developers to integrate radio control into their applications.
 
 ## Links
-Hamlib Github Link: https://github.com/Hamlib/Hamlib
-Hamlib Documentation: https://hamlib.sourceforge.net/manuals/4.3/
-Hamlib Community: https://sourceforge.net/p/hamlib/discussion/
+* Hamlib Github Link can be found [here](https://github.com/Hamlib/Hamlib). 
+* Hamlib Documentation can be found [here](https://hamlib.sourceforge.net/manuals/4.3/).
+* Hamlib Community can be found [here](https://sourceforge.net/p/hamlib/discussion/).
 
 ## Hamlib in the Hampod
 In order to allow for users to interface with multiple radios, several files had to be implemented with Hamlib functions. 
