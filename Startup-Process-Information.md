@@ -1,3 +1,5 @@
+
+## Context
 Since The Hamlib Library currently being used supports multiple rigs, the Hampod needs a system which can handle this list. The startup process will have the option to grow dynamically to include the new radios Hamlib adds when it updates. This is done via creating and updating a group of text files whenever Hamlib updates. This creates an internal database that links each of the companies to each of their models and the respective Hamlib radio ID.  
 
 |     Make and Model Text Files                        |                                                      |
