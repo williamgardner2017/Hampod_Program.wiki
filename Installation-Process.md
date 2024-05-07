@@ -55,5 +55,6 @@ pi@bar:~$ sudo nano /etc/apt/sources.list
 ```
 17. Replace the code in the <code>sources.list</code> file with the following: 
 ```list
-pi@bar:~$ sudo nano /etc/apt/sources.list
+deb http://archive.debian.org/debian/ stretch main non-free contrib
+deb-src
 ```
