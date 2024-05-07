@@ -54,7 +54,7 @@ Button Mapping:
 | * | *Decimal*       |
 | # | *Enter value*   |
 
-For more information about the Hamlib functions being utilized, refer [here](). 
+For more information about the Hamlib functions being utilized in Frequency Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#frequency-mode). 
 
 ### Normal Mode
 Normal Mode is the default starting mode. This mode contains most of the important rig features including functionality like getting/setting the rig mode (CW, LSB, USB) or getting/setting the RIT Status. 
@@ -79,6 +79,8 @@ Button Mapping:
 | 8 | Get VOX Gain        | Set VOX Gain        | Get Microphone Gain        | Set Microphone Gain        | Get RF Power               | Set RF Power               |
 | 9 | Get VOX Delay       | Set VOX Delay       | Get Audio Balance          | Set Audio Balance          | Get Standing Wave Ratio    | Set Standing Wave Ratio    |
 
+For more information about the Hamlib functions being utilized in Normal Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#normal-mode). 
+
 ### Monitoring Mode
 
 Button Mapping: 
@@ -96,6 +98,8 @@ Button Mapping:
 | 9 | Squelch Function           |
 | * | *Stop all monitoring*      |
 | # | *Inquiry button functions* |
+
+For more information about the Hamlib functions being utilized in Monitoring Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#monitoring-mode). 
 
 ## Navigation between modes 
 By pressing and holding B with shift 0, you will go into Mode Select state:
