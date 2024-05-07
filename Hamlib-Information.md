@@ -28,10 +28,31 @@ The HamlibSetFunctions file consists of all function that pertain to setting som
 2. Call the Hamlib set function. 
 3. Convert the output to a string specified towards the command. 
 4. Return the string output. 
+
 Why was each function structured this way? I felt it allowed for custom modification to the string output if need be. 
+
+ADD MORE HERE
+
+#### Currently Implemented Set Functions
+The following is a set of Hamlib set functions that (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
+
 
 
 ### HamlibGetFunctions (.c/.h files)
+The HamlibGetFunctions file acts as an adapter for Hamlib by using wrapper functions which then call the Hamlib functions directly. This allows for the ability to swap out Hamlib with another radio interface library without the need to revamp the entire system. 
+
+The HamlibGetFunctions file consists of all function that pertain to setting some value on the rig (e.g. Setting the frequency). Each wrapper function follows a similar format: 
+1. Parse the provided void pointer array. 
+2. Call the Hamlib get function. 
+3. Convert the output to a string specified towards the command. 
+4. Return the string output. 
+
+Why was each function structured this way? I felt it allowed for custom modification to the string output if need be. 
+
+ADD MORE HERE
+
+#### Currently Implemented Get Functions
+The following is a set of Hamlib get functions that (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
 
 ### Modes (.c/.h files)
 A majority of the modes on the Hampod call functions either from Hamlib or external functions (that act as adapters) that then call Hamlib. 
