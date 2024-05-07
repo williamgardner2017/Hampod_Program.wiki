@@ -34,7 +34,9 @@ DESCRIBE HERE
 Button Mapping: 
 
 ### Frequency Mode
-DESCRIBE HERE
+Frequency Mode allows a user to change the currently displayed frequency on their rig. The button layout of Frequency Mode is straightforward. Buttons 0-9 act as the numbers to input, button "*" acts as a decimal point, and button "#" enters the value from the keypresses. 
+
+For instance, let's say you want to change the current frequency of 45.000 Mhz on your ICOM7300 to 43.575 Mhz. Well, you would type in
 
 Button Mapping: 
 |   | Button Function |
@@ -51,6 +53,8 @@ Button Mapping:
 | 9 | *Input*         |
 | * | *Decimal*       |
 | # | *Enter value*   |
+
+For more information about the Hamlib functions being utilized, refer [here](). 
 
 ### Normal Mode
 Normal Mode is the default starting mode. This mode contains most of the important rig features including functionality like getting/setting the rig mode (CW, LSB, USB) or getting/setting the RIT Status. 
