@@ -9,4 +9,6 @@ There are two methods of installation
 
 ### Manual Install
 1. On a separate computer, install BalenaEtcher. 
-2. From the NanoPi Neo Official Card Image site, download Debian-Jessie 4.14 (named > "h3-sd-debian-jessie-4.14-armhf-20231107.img.gz"). The link can be found [here](https://drive.google.com/drive/folders/1e4Wfx4CHkoSPDZRQXm3iCkbFSOEFx4pU). 
+2. From the NanoPi Neo Official Card Image site, download Debian-Jessie 4.14. 
+> "h3-sd-debian-jessie-4.14-armhf-20231107.img.gz"
+The link can be found [here](https://drive.google.com/drive/folders/1e4Wfx4CHkoSPDZRQXm3iCkbFSOEFx4pU). 
