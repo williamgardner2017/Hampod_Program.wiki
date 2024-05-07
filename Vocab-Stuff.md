@@ -3,6 +3,7 @@
 The following is a dictionary for words frequently used both in the Hampod documentation and regarding Ham Radios.
 
 ## A
+* Adapter Pattern - A structural pattern in code that allows the interface of an existing class to be used as another interface. 
 * Attenuation Level - 
 
 ## B
@@ -45,12 +46,14 @@ The following is a dictionary for words frequently used both in the Hampod docum
 ## Q
 
 ## R
-* Recommended Standard 232 (RS232) - 
+* Receive (RX) - In communication, the component which accepts incoming signals. 
+* Recommended Standard 232 (RS232) - A method for serial communication transmission of data. 
 
 ## S
 * Serial - Refer to "Recommended Standard 232". 
 
 ## T
+* Transmit (TX) - In communication, the component which sends signals out. 
 
 ## U
 * Universal Serial Bus (USB) - 
