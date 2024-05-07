@@ -29,10 +29,16 @@ A majority of the modes on the Hampod call functions either from Hamlib or exter
 
 #### Normal Mode
 
+For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#normal-mode). 
+
 #### Frequency Mode
+
+For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#frequency-mode). 
 
 
 #### Monitoring Mode
+
+For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#monitoring-mode). 
 
 ### Radio (.c/.h)
 
