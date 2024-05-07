@@ -28,10 +28,9 @@ PROVIDE TABLE WITH DATA HERE.
 
 In order to save a rig, follow these steps: 
 1. Go through the process of loading a rig up through the non-save startup. 
-> 
-i. Choose make, 
-ii. Choose model, 
-iii. Choose port, 
-iv. Press 0 to not load additional radios. 
+> i. Choose make, 
+> ii. Choose model, 
+> iii. Choose port, 
+> iv. Press 0 to not load additional radios. 
 
 2. Once through the startup process, navigate to Config Mode by holding B and choosing "Config Mode."
