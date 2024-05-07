@@ -18,6 +18,11 @@ Since The Hamlib Library currently being used supports multiple rigs, the Hampod
 |     <COMPANY>_Model.txt   (e.g. Icom_Model.txt)      |     List of models for each respective company.      |
 |     <COMPANY>_Hamlib.txt   (e.g. Icom_Hamlib.txt)    |     List of Hamlib IDs for each respective model.    |
 
+To load a rig, go through the following steps: 
+1. Choose a make for the radio you want to connect to (e.g. Flex Radio, ICOM, Kenwood). 
+2. Choose a model for the radio you want to connect to (e.g. IC7300, TS2000). 
+3. Choose the port that the radio is currently connected through. By default: 
+ 
 
 
 ### Save Startup
@@ -27,10 +32,13 @@ The data stored on these files is quite straightforward. Specifically:
 PROVIDE TABLE WITH DATA HERE. 
 
 In order to save a rig, follow these steps: 
-1. Go through the process of loading a rig up through the non-save startup. 
+1. Go through the process of loading a rig up through the non-save startup: 
 > i. Choose make, 
 > ii. Choose model, 
 > iii. Choose port, 
 > iv. Press 0 to not load additional radios. 
 
 2. Once through the startup process, navigate to Config Mode by holding B and choosing "Config Mode."
+3. PROVIDE BUTTON PRESS TO SAVE RIG SETTINGS
+
+Now next time you turn on the Hampod, you can press 1 on startup and choose the keypad number that correlates to your rig! 
