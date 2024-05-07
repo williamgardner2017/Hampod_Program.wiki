@@ -34,11 +34,21 @@ DESCRIBE HERE
 Button Mapping: 
 
 ### Frequency Mode
-Frequency Mode allows a user to change the currently displayed frequency on their rig. The button layout of Frequency Mode is straightforward. Buttons 0-9 act as the numbers to input, button "*" acts as a decimal point, and button "#" enters the value from the keypresses. 
+Frequency Mode allows a user to change the currently displayed frequency on their rig. The button layout of Frequency Mode is straightforward. Buttons 0-9 act as the numbers to input, button '*' acts as a decimal point, and button '#' enters the value from the keypresses. 
 
-For instance, let's say you want to change the current frequency of 45.000 Mhz on your ICOM7300 to 43.575 Mhz. Well, you would type in
+#### Example Usage
+Let's say you want to change the current frequency of 45.000 Mhz on your ICOM7300 to 43.575 Mhz. You would then press: 
+1. Press '4'. 
+2. Press '3'. 
+3. Press '*'. 
+4. Press '5'. 
+5. Press '7'. 
+6. Press '5'. 
+7. Press '#' to enter. 
 
-Button Mapping: 
+The entered frequency should change the displayed frequency. The test-to-speech system in the Hampod should then output the new frequency. 
+
+#### Button Mapping 
 |   | Button Function |
 |---|-----------------|
 | 0 | *Input*         |
@@ -65,7 +75,7 @@ Once a function is called, the shift value returns to 0. You will need to shift 
 
 Hamlib information for Normal Mode can be found here: 
 
-Button Mapping: 
+#### Button Mapping
 |   | S0 H0               | S0 H1               | S1 H0                      | S1 H1                      | S2 H0                      | S2 H1                      |
 |---|---------------------|---------------------|----------------------------|----------------------------|----------------------------|----------------------------|
 | 0 | Get Noise Reduction | Set Noise Reduction | Get Compression            | Set Compression            | Get Tone Control           | Set Tone Control           |
@@ -83,7 +93,7 @@ For more information about the Hamlib functions being utilized in Normal Mode, r
 
 ### Monitoring Mode
 
-Button Mapping: 
+#### Button Mapping
 |   | Monitor Value              |
 |---|----------------------------|
 | 0 | N/A                        |
