@@ -15,6 +15,8 @@
 [Startup Process Information](https://github.com/williamgardner2017/Hampod_Program/wiki/Startup-Process-Information)
 
 ## Miscellaneous
+[Commonly Known Issues](https://github.com/williamgardner2017/Hampod_Program/wiki/Commonly-Known-Issues)
+
 [Features to Improve](https://github.com/williamgardner2017/Hampod_Program/wiki/Features-to-Improve)
 
 [Vocab Stuff](https://github.com/williamgardner2017/Hampod_Program/wiki/Vocab-Stuff)
