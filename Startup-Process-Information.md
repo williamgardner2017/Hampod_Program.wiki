@@ -28,7 +28,7 @@ PROVIDE TABLE WITH DATA HERE.
 
 In order to save a rig, follow these steps: 
 1. Go through the process of loading a rig up through the non-save startup. 
-
+> 
 i. Choose make, 
 ii. Choose model, 
 iii. Choose port, 
