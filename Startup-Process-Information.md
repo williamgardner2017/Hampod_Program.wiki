@@ -1,5 +1,14 @@
+# Hampod Project Startup Process
+
+## Introduction
+
+This page attempts to provide any information regarding the startup process for the Hampod Project. This includes information including: 
+* The context behind the startup process. 
+* A list of currently implemented modes and what each does. 
+* How to implement new modes into the Hampod. 
 
 ## Context
+### Non-Save Startup
 Since The Hamlib Library currently being used supports multiple rigs, the Hampod needs a system which can handle this list. The startup process will have the option to grow dynamically to include the new radios Hamlib adds when it updates. This is done via creating and updating a group of text files whenever Hamlib updates. This creates an internal database that links each of the companies to each of their models and the respective Hamlib radio ID.  
 
 |     Make and Model Text Files                        |                                                      |
@@ -8,3 +17,19 @@ Since The Hamlib Library currently being used supports multiple rigs, the Hampod
 |     Company_List.txt                                 |     List of all the companies supported by Hamlib.   |
 |     <COMPANY>_Model.txt   (e.g. Icom_Model.txt)      |     List of models for each respective company.      |
 |     <COMPANY>_Hamlib.txt   (e.g. Icom_Hamlib.txt)    |     List of Hamlib IDs for each respective model.    |
+
+
+
+### Save Startup
+Now let's say a user wants to bypass the hassle of running through the Make, Model, and Port to find a radio they have loaded on the Hampod prior. Thankfully, a simple yet effective save file system provides the ability for a user to load a save file containing information about a previously loaded rig, allowing them to jump straight into using the Hampod. 
+
+The data stored on these files is quite straightforward. Specifically: 
+PROVIDE TABLE WITH DATA HERE. 
+
+In order to save a rig, follow these steps: 
+1. Go through the process of loading a rig up through the non-save startup. 
+a. Choose make, 
+b. Choose model, 
+c. Choose port, 
+d. Press 0 to not load additional radios. 
+2. Once through the startup process, navigate to Config Mode by holding B and choosing 
