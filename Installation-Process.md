@@ -56,25 +56,36 @@ pi@bar:~$ sudo nano /etc/apt/sources.list
 17. Replace the code in the <code>sources.list</code> file with the following: 
 ```list
 deb http://archive.debian.org/debian/ stretch main non-free contrib
-deb-src
-```
-
-
-
-deb http://archive.debian.org/debian/ stretch main non-free contrib
 deb-src http://archive.debian.org/debian/ stretch main non-free contrib
-
-18. Run "sudo apt-get update"
-19. If it errors: 
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 04EE7237B7D453EC
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 648ACFD622F3D138
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 0E98404D386FA1D9
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys EF0F382A1A7B6500
-16. Run "sudo apt-get install gcc"
-17. Install git
-18. 
-17. Install Hamlib
-// 18. Run sudo apt-get install libhamlib-dev
-19. sudo ldconfig
-
-19. Run "sudo usermod -aG dialout pi"
+```
+18. Run the following (NOTE: This might take a while). If it errors, go to step 19. 
+```console
+pi@bar:~$ sudo apt-get update
+```
+19. If it errors, run the following. Then rerun step 18: 
+```console
+pi@bar:~$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 04EE7237B7D453EC
+pi@bar:~$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 648ACFD622F3D138
+pi@bar:~$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 0E98404D386FA1D9
+pi@bar:~$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys EF0F382A1A7B6500
+```
+20. Install "gcc" through running the following: 
+```console
+pi@bar:~$ sudo apt-get install gcc
+```
+21. Install "git" through running the following: 
+```console
+pi@bar:~$ sudo apt-get install git
+```
+22. Install the Hamlib library through running the following: 
+PROVIDE HAMLIB PROCESS
+23. Install the Festival library through running the following: 
+PROVIDE FESTIVAL PROCESS
+24. Run the following: 
+```console
+pi@bar:~$ sudo ldconfig
+```
+25. Run the following: 
+```console
+pi@bar:~$ sudo usermod -aG dialout pi
+```
