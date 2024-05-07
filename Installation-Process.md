@@ -54,4 +54,6 @@ ssh pi@<yourip>
 pi@bar:~$ sudo nano /etc/apt/sources.list
 ```
 17. Replace the code in the <code>sources.list</code> file with the following: 
-
+```list
+pi@bar:~$ sudo nano /etc/apt/sources.list
+```
