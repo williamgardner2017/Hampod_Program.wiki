@@ -15,9 +15,13 @@ There are two methods of installation
 5. Provide NanoPi with power using power cable and internet with ethernet cable. 
 6. Run your computer IP. 
 7. Run root@<yourip>. 
-8. Create "pi" user by running 
+8. Create "pi" user by running: 
 ```console
 root@bar:~$ sudo adduser pi
 ```
-
-9. 
+9. Go through process of setting up user. 
+10. exit the root user by running: 
+```console
+root@bar:~$ exit
+```
+11. 
