@@ -55,4 +55,4 @@ pi@bar:~$ sudo nano /etc/apt/sources.list
 ```
 17. Replace the code in the "sources.list" file with the following: 
 
-![Tux, the Linux mascot](/assets/images/tux.png)
+![Tux, the Linux mascot](/images/tux.png)
