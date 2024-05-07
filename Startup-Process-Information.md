@@ -23,6 +23,7 @@ To load a rig, go through the following steps:
 2. Choose a make for the radio you want to connect to (e.g. Flex Radio, ICOM, Kenwood). 
 3. Choose a model for the radio you want to connect to (e.g. IC7300, TS2000). 
 4. Choose the port that the radio is currently connected through. By default: 
+
 | Keypress | Port     | Note                                                         |
 |----------|----------|--------------------------------------------------------------|
 | 1        | Serial 0 | Is the 3 pins inside on the PCB (Not the port on the back).  |
