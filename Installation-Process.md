@@ -14,7 +14,10 @@ There are two methods of installation
 4. Plug microSD into NanoPi Neo. 
 5. Provide NanoPi with power using power cable and internet with ethernet cable. 
 6. Run your computer IP. 
-7. Run root@<yourip>. 
+7. "ssh" into your NanoPi Neo by: 
+```console
+ssh root@<yourip>
+```
 8. Create "pi" user by running: 
 ```console
 root@bar:~$ sudo adduser pi
@@ -24,4 +27,16 @@ root@bar:~$ sudo adduser pi
 ```console
 root@bar:~$ exit
 ```
-11. 
+11. Now that you have a non-root user, "ssh" into your NanoPi Neo through the "pi user by running: 
+```console
+ssh pi@<yourip>
+```
+12. Retrieve your IP address for the NanoPi by running: 
+```console
+pi@bar:~$ ip addr
+```
+13. Exit pi user and return to root user by running the following: 
+```console
+pi@bar:~$ exit
+ssh root@<yourip>
+```
