@@ -53,6 +53,5 @@ ssh pi@<yourip>
 ```console
 pi@bar:~$ sudo nano /etc/apt/sources.list
 ```
-17. Replace the code in the "sources.list" file with the following: 
+17. Replace the code in the <h5 a><strong><code>sources.list</code></strong></h5>" file with the following: 
 
-![Tux, the Linux mascot](/images/tux.png)
