@@ -35,8 +35,24 @@ ssh pi@<yourip>
 ```console
 pi@bar:~$ ip addr
 ```
-13. Exit pi user and return to root user by running the following: 
+13. Exit "pi" user and return to "root" user by running the following: 
 ```console
 pi@bar:~$ exit
 ssh root@<yourip>
 ```
+14. Give the "pi" user "sudo" permissions by running the following: 
+```console
+root@bar:~$ sudo usermod -aG sudo pi
+```
+15. Exit "root" user and return to "pi" user by running the following: 
+```console
+root@bar:~$ exit
+ssh pi@<yourip>
+```
+16. Run the following: 
+```console
+pi@bar:~$ sudo nano /etc/apt/sources.list
+```
+17. Replace the code in the "sources.list" file with the following: 
+
+![Tux, the Linux mascot](/assets/images/tux.png)
