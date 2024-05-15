@@ -51,6 +51,23 @@ KeyBinding: Bind the C and D keys, along with the key modifiers, to go directly 
 | 8 | *Decrement Setting*         |
 | 9 | *Conferm changes* |
 
+#### Add configs
+To add Configs, you just need to update the `Configs.txt` file
+
+| Paramiter type | Description | Posible Values | Does order matter/ required for what type |
+| -------------- | ----------- | -------------- | ---------------------------------------- |
+| Name | Sets the name for the config that will be referred to when retreiveing said config and with audio out | Any name |This must be first |
+| Type | Sets what input type for the setting | OnOff Numeric OnOffNumeric Selection Other | Must be second |
+| Default | The default value for the setting | Integer | For all types |
+| MinValue | Minumun value this setting can be set to | Integer | Numberic, OnOffNumeric | 
+| MaxValue | Maximum value this setting can be set to | Integer | Numberic, OnOffNumeric | 
+| StepSize | How much to increment or decrement the setting by | Integer | Numberic, OnOffNumeric | 
+| SelectionSize | The number of items in a list to chose from | Integer | Selection |
+| SelectionSet | A list of items to be selected from | Comma separated Strings | Selection |
+
+
+
+
 ### Frequency Mode
 Frequency Mode allows a user to change the currently displayed frequency on their rig. The button layout of Frequency Mode is straightforward. Buttons 0-9 act as the numbers to input, button '*' acts as a decimal point, and button '#' enters the value from the keypresses. 
 
