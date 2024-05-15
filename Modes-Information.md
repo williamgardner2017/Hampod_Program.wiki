@@ -29,9 +29,27 @@ Currently four modes have been created, Normal, DTMF, Frequency enter, and Confi
 As stated above, there are five modes. This section will cover what each does and the default button mapping of each. 
 
 ### Config Mode
-DESCRIBE HERE
+Config Mode allows a user to set/change/save Hampod settings. While there are not many settings currently implemented, with most being just placeholders, Config Mode is primarily setup to be easy for future developers to expand.
 
-Button Mapping: 
+Leaving Config mode without confirming the changes to settings will cancel the changes.
+
+Currently, there are 2 main settings implemented
+
+Save: Press a key to select a save file
+
+KeyBinding: Bind the C and D keys, along with the key modifiers, to go directly to a mode of choice
+
+#### Button Mapping: 
+|   | Button Function |
+|---|-----------------|
+| 0 | *Back*          |
+| 2 | *Increment current value*         |
+| 4 | *Prior setting*         |
+| 5 | *Further setting options*         |
+| 6 | *Next setting*         |
+| 7 | *Cancel changes*|
+| 8 | *Decrement Setting*         |
+| 9 | *Conferm changes* |
 
 ### Frequency Mode
 Frequency Mode allows a user to change the currently displayed frequency on their rig. The button layout of Frequency Mode is straightforward. Buttons 0-9 act as the numbers to input, button '*' acts as a decimal point, and button '#' enters the value from the keypresses. 
