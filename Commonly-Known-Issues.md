@@ -16,5 +16,5 @@ This section will be divided into Hardware and Software issues.
 * Setting the VFO function does not work correctly, where it changes from VFO A to B, but not vice versa (ICOM7300 issue). 
 * Given long strings to output, the text-to-speech system for some reason has a gradual decrease in pitch. This can be seen when listing rig models during startup for instance. 
 * Set level functions still crash. The issue is how the void pointers are being cast possibly. 
-* 
-* 
+* Some of the monitoring functions in Monitoring Mode crash the system. The only one tested was frequency. 
+* Speaking of monitoring, if the S0 debugger port is connected, enabling monitoring of functions will crash the system. 
