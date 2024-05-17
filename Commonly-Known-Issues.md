@@ -10,6 +10,7 @@ During the year that the Hampod Project was initiated, we only had finite time t
 This section will be divided into Hardware and Software issues. 
 ### Hardware
 * The Serial port for some odd reason does not work properly. This could possibly be either a rig issue or a Hampod issue (even though I say it is a Hampod issue since the Kenwood TS2000 and yaesu 450d would not connect properly). 
+* When developing for the Hampod, the microSD card will corrupt eventually due to the number of writes that you make to it when git pulling, compiling, etc. (We know this occurs because it happens to us during Rose Show, the biggest demo day at our university). Signs of this issue include getting I/O errors as well as having the system not loading when trying to enter files on the Hampod. 
 
 ### Software
 * Setting the VFO function does not work correctly, where it changes from VFO A to B, but not vice versa (ICOM7300 issue). 
