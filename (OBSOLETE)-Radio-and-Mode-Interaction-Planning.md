@@ -1,4 +1,4 @@
-!IMPORTANT! THIS IS A DEPRECIATED DESIGN CHOICE. THE HAMPOD PROJECT NO LONGER USES THIS. 
+!IMPORTANT! THIS IS AN OBSOLETE DESIGN CHOICE. THE HAMPOD PROJECT NO LONGER USES THIS. 
 
 The goal is to have the radio not need to know any specific information about the modes in order to use them and be informed about their capabilities.
 
