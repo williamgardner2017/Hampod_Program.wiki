@@ -40,6 +40,7 @@ The following is a dictionary for words frequently used both in the Hampod docum
 ## O
 
 ## P
+* PlantUML - PlantUML is an open-source tool allowing users to create diagrams from a plain text language. 
 * Plugins - The mods to connect to a new radio. 
 * Preamp -  
 
