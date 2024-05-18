@@ -104,13 +104,19 @@ The entered frequency should change the displayed frequency. The test-to-speech 
 ### Normal Mode
 Normal Mode is the default starting mode. This mode contains most of the important rig features including functionality like getting/setting the rig mode (CW, LSB, USB) or getting/setting the RIT Status. 
 
-On the keypad, each number button contains several options. In order to 
+On the keypad, each number button contains several options. In order to shift between features, one needs to know how shifting and holding work. 
+
+To shift, button A would be pressed some number of times to get a certain function. For instance, if you want to get tone control value, you would press button A twice, and then press 0. 
+
+To hold, you would simply hold down a button. Now let's say you want to set tone control. Then you would shift twice (two button presses for A), and then hold 0 down. That should allow you to set tone control. 
 
 Once a function is called, the shift value returns to 0. You will need to shift back in order to call that function again. 
 
 For more information about the Hamlib functions being utilized in Normal Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#normal-mode). 
 
 #### Button Mapping
+S - Shift
+H - Hold
 |   | S0 H0               | S0 H1               | S1 H0                      | S1 H1                      | S2 H0                      | S2 H1                      |
 |---|---------------------|---------------------|----------------------------|----------------------------|----------------------------|----------------------------|
 | 0 | Get Noise Reduction | Set Noise Reduction | Get Compression            | Set Compression            | Get Tone Control           | Set Tone Control           |
@@ -125,8 +131,12 @@ For more information about the Hamlib functions being utilized in Normal Mode, r
 | 9 | Get VOX Delay       | Set VOX Delay       | Get Audio Balance          | Set Audio Balance          | Get Standing Wave Ratio    | Set Standing Wave Ratio    |
 
 ### Monitoring Mode
+Monitoring mode was one of the last modes implemented on the Hampod (meaning it might need to be tested). Monitoring mode allows users to enable or disable the Hampod from automatically reading changes made directly to the connected rig. For instance, if a user were to change the frequency directly on their radio, the Hampod would read it out to the user. Note that the text-to-speech output is slow because the Hampod must go through a list to check if a value changed. The only function confirmed to work is the Monitoring Frequency. 
 
 For more information about the Hamlib functions being utilized in Monitoring Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#monitoring-mode). 
+
+#### Example Usage
+In order to monitor a value
 
 #### Button Mapping
 |   | Monitor Value              |
