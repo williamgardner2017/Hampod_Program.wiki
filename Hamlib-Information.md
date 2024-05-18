@@ -113,7 +113,7 @@ The following is a set of Hamlib get functions that exist within the HamlibGetFu
 * get_func (Any of the RIG_FUNC features in Hamlib)
 
 ### Modes (.c/.h files)
-A majority of the modes on the Hampod call functions either from Hamlib or external functions (that act as adapters) that then call Hamlib. 
+A majority of the modes on the Hampod call functions either from Hamlib or external functions (that act as adapters) that then call Hamlib. Specifically, Normal Mode and Monitoring Mode call functions from the HamlibSetFunctions and HamlibGetFunctions files (Frequency Mode calls Hamlib directly since we did not have time to convert it over; however it should be a simple change). 
 
 #### Normal Mode
 
