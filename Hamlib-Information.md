@@ -116,16 +116,12 @@ The following is a set of Hamlib get functions that exist within the HamlibGetFu
 A majority of the modes on the Hampod call functions either from Hamlib or external functions (that act as adapters) that then call Hamlib. Specifically, Normal Mode and Monitoring Mode call functions from the HamlibSetFunctions and HamlibGetFunctions files (Frequency Mode calls Hamlib directly since we did not have time to convert it over; however it should be a simple change). 
 
 #### Normal Mode
-
-For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#normal-mode). 
+For more information about the Normal Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#normal-mode). 
 
 #### Frequency Mode
-
-For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#frequency-mode). 
-
+For more information about the Frequency Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#frequency-mode). 
 
 #### Monitoring Mode
-
 For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#monitoring-mode). 
 
 ### Radio (.c/.h)
@@ -142,6 +138,8 @@ When the connection is closed, the Radio object uses the function "freeRadio" wh
 
 ### Startup (.c/.h)
 The Startup process also uses Hamlib to pull supported rigs. Using the function “rig_list_foreach(callback, &rig)”, every “rig” supported by Hamlib is called on the function “callback”. Then the rig object, specifically the information like id and model, can be pulled and appended to its respective company text file. It's such a useful function to allow for the Hampod's life to be extended. 
+
+For more information about the Startup process specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Startup-Process-Information)
 
 ## Acknowledgements
 I special thanks to Michael Black for continuing a great open-source library to work with as well as providing help and feedback on the forums. 
