@@ -51,9 +51,20 @@ char* set_value(void* input) {
 ```
 
 #### Currently Implemented Set Functions
-The following is a set of Hamlib set functions that exist on the current Hampod implementation (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
-
-
+The following is a set of Hamlib set functions that exist within the HamlibSetFunctions file (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
+* set_frequency
+* set_mode
+* set_vfo
+* set_ptt
+* set_rit_offset
+* set_xit_offset
+* set_tuning_step
+* set_CTCSS_sub_audible_tone
+* set_current_encoding_digitally_coded_squelch_code
+* set_current_CTCSS_sub_audible_squelch_tone
+* set_current_continuous_tone_controlled_squelch_code
+* set_level (Any of the RIG_LEVEL features in Hamlib)
+* set_func (Any of the RIG_FUNC features in Hamlib)
 
 ### HamlibGetFunctions (.c/.h files)
 The HamlibGetFunctions file acts as an adapter for Hamlib by using wrapper functions which then call the Hamlib functions directly. This allows for the ability to swap out Hamlib with another radio interface library without the need to revamp the entire system. 
@@ -86,7 +97,20 @@ char* get_value(void* input) {
 ```
 
 #### Currently Implemented Get Functions
-The following is a set of Hamlib get functions that exist on the current Hampod implementation (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
+The following is a set of Hamlib get functions that exist within the HamlibGetFunctions file (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
+* get_frequency
+* get_mode
+* get_vfo
+* get_ptt
+* get_rit_offset
+* get_xit_offset
+* get_tuning_step
+* get_CTCSS_sub_audible_tone
+* get_current_encoding_digitally_coded_squelch_code
+* get_current_CTCSS_sub_audible_squelch_tone
+* get_current_continuous_tone_controlled_squelch_code
+* get_level (Any of the RIG_LEVEL features in Hamlib)
+* get_func (Any of the RIG_FUNC features in Hamlib)
 
 ### Modes (.c/.h files)
 A majority of the modes on the Hampod call functions either from Hamlib or external functions (that act as adapters) that then call Hamlib. 
