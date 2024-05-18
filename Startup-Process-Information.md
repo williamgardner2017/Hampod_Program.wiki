@@ -52,3 +52,6 @@ In order to save a rig, follow these steps:
 4. Press any button from 1-9. Whatever number you press is where the current rig will be saved. 
 
 Now next time you turn on the Hampod, you can press 1 on startup and choose the keypad number that correlates to your rig! 
+
+## Startup Schematic (Non-config)
+![image](https://github.com/williamgardner2017/Hampod_Program/assets/73203044/e5d69180-db4e-42e9-bc3e-376c4a02c115)
