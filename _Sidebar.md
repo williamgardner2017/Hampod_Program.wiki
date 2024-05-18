@@ -12,6 +12,8 @@
 
 [Modes Information](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information)
 
+[Software PlantUML Diagram](https://github.com/williamgardner2017/Hampod_Program/wiki/PlantUML-Diagram)
+
 [Startup Process Information](https://github.com/williamgardner2017/Hampod_Program/wiki/Startup-Process-Information)
 
 ## Miscellaneous
