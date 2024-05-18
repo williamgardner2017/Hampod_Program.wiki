@@ -48,6 +48,7 @@ In order to save a rig, follow these steps:
   iii. Choose port, 
   iv. Press 0 to not load additional radios. 
 2. Once through the startup process, navigate to Config Mode by holding B and choosing "Config Mode."
-3. PROVIDE BUTTON PRESS TO SAVE RIG SETTINGS
+3. Press 5 in "Config Mode". 
+4. Press any button from 1-9. Whatever number you press is where the current rig will be saved. 
 
 Now next time you turn on the Hampod, you can press 1 on startup and choose the keypad number that correlates to your rig! 
