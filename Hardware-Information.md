@@ -6,10 +6,13 @@ The hardware of the Hampod is a PCB that is mounted on top of the NanoPi. The bo
 ## Hardware Components
 
 ### Audio Jack
+By default, the internal speaker is used for outputting sound. However, in the scenario when a user wants a louder output through external speakers, the audio jack provides the ability to do so. For debugging purposes, an LED indicates when the audio jack is in use. 
 
 ### Fan
+The fan provides air to the power supply since it heats up. If the user chooses a switching regulator replacement over the standard 7805 linear regulator, the fan does not need to be installed. 
 
 ### Internal Speaker
+The internal speaker outputs an audible text-to-speech voice for the user when interacting with the Hampod. Since there is an external speaker jack, the interal speaker is used by default when no other audio device is plugged in. 
 
 ### Keypad
 The user operates the Hampod with a 4x4 touch tone keypad. This keypad is identical to a keypad of a touch tone phone with the addition of a fourth column containing the A, B, C, and D keys. This is a very simple input peripheral that is ideally easy for a visually impaired user to use. 
@@ -29,7 +32,6 @@ The NanoPi NEO is a single board computer (SBC) that runs our code. It has a qua
 For more information about the NanoPi Neo, the wiki can be found [here](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO)
 
 For the product link, the website can be found [here](https://www.friendlyelec.com/index.php?route=product/product&product_id=132)
-PROVIDE LINK TO NANOPI WIKI
 
 ## Hardware Schematic
 ![image](https://github.com/williamgardner2017/Hampod_Program/assets/73203044/54a0b403-0f29-413a-aa7c-bf2b5411704c)
