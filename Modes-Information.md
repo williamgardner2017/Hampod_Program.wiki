@@ -136,7 +136,9 @@ Monitoring mode was one of the last modes implemented on the Hampod (meaning it 
 For more information about the Hamlib functions being utilized in Monitoring Mode, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Hamlib-Information#monitoring-mode). 
 
 #### Example Usage
-In order to monitor a value
+In order to enable monitoring for a value, let's say frequency, you would simply press 1. Then the Hampod should speak out the current frequency only when the value is changed. 
+
+In order to disable monitoring for a value, let's again say frequency, you would once again press 1. The Hampod should no longer monitor frequency. 
 
 #### Button Mapping
 |   | Monitor Value              |
