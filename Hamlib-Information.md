@@ -129,8 +129,19 @@ For more information about the Monitoring Mode specifically, refer [here](https:
 For more information about the Monitoring Mode specifically, refer [here](https://github.com/williamgardner2017/Hampod_Program/wiki/Modes-Information#monitoring-mode). 
 
 ### Radio (.c/.h)
+The Radio file is the object that stores any important information about the Radio connected. Specifically, the "rig_model_t" and "port" variables are what require Hamlib to work properly. 
+
+When initialized with these values, the Radio object can call: 
+* "rig_init" to initialize the rig in Hamlib. 
+* "rig_set_conf" from Hamlib to choose the port. 
+* "rig_open" to open the connection between the user's radio and the Hampod. 
+
+When the connection is closed, the Radio object uses the function "freeRadio" which calls the Hamlib functions: 
+* "rig_close" to close the connection between the user's radio and the Hampod. 
+* "rig_cleanup" to clear the memory of the previously connected rig. 
 
 ### Startup (.c/.h)
+
 
 ## Acknowledgements
 I special thanks to Michael Black for continuing a great open-source library to work with as well as providing help and feedback on the forums. 
