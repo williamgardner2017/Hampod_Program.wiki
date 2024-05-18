@@ -4,7 +4,7 @@
 This page mainly covers any currently known issues with both the Hampod Hardware or Software. 
 
 ## Context
-During the year that the Hampod Project was initiated, we only had finite time to implement base level functionality. Thus, there will be instances of edges cases or overlooked factors that will pop up 
+During the year that the Hampod Project was initiated, we only had finite time to implement base level functionality. Thus, there will be instances of edges cases or overlooked factors that will pop up. 
 
 ## Issues
 This section will be divided into Hardware and Software issues. 
