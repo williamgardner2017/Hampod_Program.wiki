@@ -141,7 +141,7 @@ When the connection is closed, the Radio object uses the function "freeRadio" wh
 * "rig_cleanup" to clear the memory of the previously connected rig. 
 
 ### Startup (.c/.h)
-
+The Startup process also uses Hamlib to pull supported rigs. Using the function “rig_list_foreach(callback, &rig)”, every “rig” supported by Hamlib is called on the function “callback”. Then the rig object, specifically the information like id and model, can be pulled and appended to its respective company text file. It's such a useful function to allow for the Hampod's life to be extended. 
 
 ## Acknowledgements
 I special thanks to Michael Black for continuing a great open-source library to work with as well as providing help and feedback on the forums. 
