@@ -31,10 +31,27 @@ The HamlibSetFunctions file consists of all function that pertain to setting som
 
 Why was each function structured this way? I felt it allowed for custom modification to the string output if need be. 
 
-ADD MORE HERE
+To add new Hamlib set functionality, simply copy and paste the following template, and then add the new functionality. 
+```
+char* set_value(void* input) {
+    RIG* rig = ((void**)input)[0]; // These will most of the time be the same. 
+    vfo_t vfo = *((vfo_t*)((void**)input)[1]);
+    <VALUE TYPE HERE> value = *((<ADD CAST TYPE HERE SIMILAR TO VFO>)((void**)input)[2]);
+    
+    char* output = malloc(100); 
+    int retcode = <HAMLIB SET FUNCTION HERE>
+    if (retcode == RIG_OK) {
+        snprintf(output, 100, "<CHANGE PRINT AS YOU LIKE> %.3f\n", value);
+    } else {
+        printf("<CHANGE PRINT AS YOU LIKE>: error = %s\n", rigerror(retcode));
+        snprintf(output, 100, "-1\n");
+    }
+    return output; 
+}
+```
 
 #### Currently Implemented Set Functions
-The following is a set of Hamlib set functions that (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
+The following is a set of Hamlib set functions that exist on the current Hampod implementation (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
 
 
 
@@ -49,10 +66,27 @@ The HamlibGetFunctions file consists of all function that pertain to setting som
 
 Why was each function structured this way? I felt it allowed for custom modification to the string output if need be. 
 
-ADD MORE HERE
+To add new Hamlib get functionality, simply copy and paste the following template, and then add the new functionality. 
+```
+char* get_value(void* input) {
+    RIG* rig = ((void**)input)[0]; // These will most of the time be the same. 
+    vfo_t vfo = *((vfo_t*)((void**)input)[1]);
+
+    <VALUE TYPE HERE> value;     
+    char* output = malloc(100); 
+    int retcode = <HAMLIB GET FUNCTION HERE>
+    if (retcode == RIG_OK) {
+        snprintf(output, 100, "<CHANGE PRINT AS YOU LIKE> %.3f\n", value);
+    } else {
+        printf("<CHANGE PRINT AS YOU LIKE>: error = %s\n", rigerror(retcode));
+        snprintf(output, 100, "-1\n");
+    }
+    return output; 
+}
+```
 
 #### Currently Implemented Get Functions
-The following is a set of Hamlib get functions that (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
+The following is a set of Hamlib get functions that exist on the current Hampod implementation (NOTE: Some of these functions might not work due to either Hamlib not supporting a rig for the specified function or the lack of testing on some). 
 
 ### Modes (.c/.h files)
 A majority of the modes on the Hampod call functions either from Hamlib or external functions (that act as adapters) that then call Hamlib. 
