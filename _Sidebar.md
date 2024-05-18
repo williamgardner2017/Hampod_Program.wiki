@@ -24,6 +24,6 @@
 [Vocab Stuff](https://github.com/williamgardner2017/Hampod_Program/wiki/Vocab-Stuff)
 
 ## Archived Designs and Documents
-[Firmware, Hampod, Plugin Communication](https://github.com/williamgardner2017/Hampod_Program/wiki/(DEPRECIATED)-High-level-layout-of-how-firmware,-hampod,-and-plugins-communicate)
+[Firmware, Hampod, Plugin Communication](https://github.com/williamgardner2017/Hampod_Program/wiki/(OBSOLETE)-High-level-layout-of-how-firmware,-hampod,-and-plugins-communicate)
 
-[Radio and Mode Interaction Planning](https://github.com/williamgardner2017/Hampod_Program/wiki/(DEPRECIATED)-Radio-and-Mode-Interaction-Planning)
+[Radio and Mode Interaction Planning](https://github.com/williamgardner2017/Hampod_Program/wiki/(OBSOLETE)-Radio-and-Mode-Interaction-Planning)
