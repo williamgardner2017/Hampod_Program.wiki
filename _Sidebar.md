@@ -5,6 +5,8 @@
 
 # Component Details
 ## Hardware
+[Device Construction](https://github.com/williamgardner2017/Hampod_Program/wiki/Device-Construction)
+
 [Hardware Information](https://github.com/williamgardner2017/Hampod_Program/wiki/Hardware-Information)
 
 ## Software
